@@ -18,7 +18,7 @@ changes.
 
 ![GitHub repo size](https://img.shields.io/github/repo-size/BingL-Li/Altium_Suppllier-Raw_Lib?style=flat-square&logo=github) ![GitHub last commit](https://img.shields.io/github/last-commit/BingL-Li/Altium_Suppllier-Raw_Lib?style=flat-square&logo=github) ![GitHub stars](https://img.shields.io/github/stars/BingL-Li/Altium_Suppllier-Raw_Lib?style=flat-square&logo=github)
 
-![Datasheets](https://img.shields.io/badge/Datasheets-198-yellow?style=flat-square&logo=filedotio) ![Total Libraries](https://img.shields.io/badge/Libraries-92-blue?style=flat-square&logo=opensourcehardware) ![IntLib](https://img.shields.io/badge/IntLib-18-green?style=flat-square&logo=librariesdotio) ![SchLib](https://img.shields.io/badge/SchLib-37-orange?style=flat-square&logo=electron) ![PcbLib](https://img.shields.io/badge/PcbLib-37-red?style=flat-square&logo=circuitverse) ![3D Models](https://img.shields.io/badge/3D%20Models-88-purple?style=flat-square&logo=blender)
+![Datasheets](https://img.shields.io/badge/Datasheets-199-yellow?style=flat-square&logo=filedotio) ![Total Libraries](https://img.shields.io/badge/Libraries-92-blue?style=flat-square&logo=opensourcehardware) ![IntLib](https://img.shields.io/badge/IntLib-18-green?style=flat-square&logo=librariesdotio) ![SchLib](https://img.shields.io/badge/SchLib-37-orange?style=flat-square&logo=electron) ![PcbLib](https://img.shields.io/badge/PcbLib-37-red?style=flat-square&logo=circuitverse) ![3D Models](https://img.shields.io/badge/3D%20Models-88-purple?style=flat-square&logo=blender)
 
 ## Library catalog
 
@@ -30,7 +30,7 @@ changes.
 | Symbol libraries | `.SchLib` | 37 |
 | Footprint libraries | `.PcbLib` | 37 |
 | 3D models | `.STP, .STEP` | 88 |
-| Datasheets | `.pdf` | 198 |
+| Datasheets | `.pdf` | 199 |
 
 ### Browse by folder
 
@@ -214,7 +214,7 @@ changes.
         - [📂 **D2F_01L2**](./Electromechanical/Switch/Limit%20Switch/Omron%20D2F/D2F_01L2/) — *🎯 1 3D*
 - [📂 Integrated Circuit](./Integrated%20Circuit/)
   - [📂 ADC-DAC](./Integrated%20Circuit/ADC-DAC/)
-    - [📂 **ADC**](./Integrated%20Circuit/ADC-DAC/ADC/) — *📄 3 PDF*
+    - [📂 **ADC**](./Integrated%20Circuit/ADC-DAC/ADC/) — *📄 4 PDF*
       - [📂 ul_AD7291BCPZ](./Integrated%20Circuit/ADC-DAC/ADC/ul_AD7291BCPZ/)
         - [📂 **AltiumDesigner**](./Integrated%20Circuit/ADC-DAC/ADC/ul_AD7291BCPZ/AltiumDesigner/) — *📐 1 SchLib | 🦶 1 PcbLib | 🎯 1 3D*
     - [📂 **Combined ADC DAC and or GPIO**](./Integrated%20Circuit/ADC-DAC/Combined%20ADC%20DAC%20and%20or%20GPIO/) — *📄 5 PDF*
@@ -530,6 +530,7 @@ changes.
 
   - [AD7291.pdf](Integrated%20Circuit/ADC-DAC/ADC/AD7291.pdf)
   - [MCP3461-2-4R-Family-Data-Sheet-DS20006404C.pdf](Integrated%20Circuit/ADC-DAC/ADC/MCP3461-2-4R-Family-Data-Sheet-DS20006404C.pdf)
+  - [swca001.pdf](Integrated%20Circuit/ADC-DAC/ADC/swca001.pdf)
   - [UG-253.pdf](Integrated%20Circuit/ADC-DAC/ADC/UG-253.pdf)
 
 #### 📂 Combined ADC DAC and or GPIO
