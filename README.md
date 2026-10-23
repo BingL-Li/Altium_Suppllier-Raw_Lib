@@ -18,7 +18,7 @@ changes.
 
 ![GitHub repo size](https://img.shields.io/github/repo-size/BingL-Li/Altium_Suppllier-Raw_Lib?style=flat-square&logo=github) ![GitHub last commit](https://img.shields.io/github/last-commit/BingL-Li/Altium_Suppllier-Raw_Lib?style=flat-square&logo=github) ![GitHub stars](https://img.shields.io/github/stars/BingL-Li/Altium_Suppllier-Raw_Lib?style=flat-square&logo=github)
 
-![Datasheets](https://img.shields.io/badge/Datasheets-199-yellow?style=flat-square&logo=filedotio) ![Total Libraries](https://img.shields.io/badge/Libraries-92-blue?style=flat-square&logo=opensourcehardware) ![IntLib](https://img.shields.io/badge/IntLib-18-green?style=flat-square&logo=librariesdotio) ![SchLib](https://img.shields.io/badge/SchLib-37-orange?style=flat-square&logo=electron) ![PcbLib](https://img.shields.io/badge/PcbLib-37-red?style=flat-square&logo=circuitverse) ![3D Models](https://img.shields.io/badge/3D%20Models-88-purple?style=flat-square&logo=blender)
+![Datasheets](https://img.shields.io/badge/Datasheets-200-yellow?style=flat-square&logo=filedotio) ![Total Libraries](https://img.shields.io/badge/Libraries-92-blue?style=flat-square&logo=opensourcehardware) ![IntLib](https://img.shields.io/badge/IntLib-18-green?style=flat-square&logo=librariesdotio) ![SchLib](https://img.shields.io/badge/SchLib-37-orange?style=flat-square&logo=electron) ![PcbLib](https://img.shields.io/badge/PcbLib-37-red?style=flat-square&logo=circuitverse) ![3D Models](https://img.shields.io/badge/3D%20Models-88-purple?style=flat-square&logo=blender)
 
 ## Library catalog
 
@@ -30,7 +30,7 @@ changes.
 | Symbol libraries | `.SchLib` | 37 |
 | Footprint libraries | `.PcbLib` | 37 |
 | 3D models | `.STP, .STEP` | 88 |
-| Datasheets | `.pdf` | 199 |
+| Datasheets | `.pdf` | 200 |
 
 ### Browse by folder
 
@@ -235,6 +235,7 @@ changes.
       - [📂 **USB HUB**](./Integrated%20Circuit/Peripheral/USB/USB%20HUB/) — *📄 1 PDF*
   - [📂 PMIC](./Integrated%20Circuit/PMIC/)
     - [📂 **Battery Charger**](./Integrated%20Circuit/PMIC/Battery%20Charger/) — *📄 1 PDF*
+    - [📂 **Battery Monitor**](./Integrated%20Circuit/PMIC/Battery%20Monitor/) — *📄 1 PDF*
     - [📂 DC-DC Converter Monolithic](./Integrated%20Circuit/PMIC/DC-DC%20Converter%20Monolithic/)
       - [📂 **Buck Step-Down**](./Integrated%20Circuit/PMIC/DC-DC%20Converter%20Monolithic/Buck%20Step-Down/) — *📄 2 PDF*
     - [📂 **Ideal Diode**](./Integrated%20Circuit/PMIC/Ideal%20Diode/) — *📄 1 PDF*
@@ -588,6 +589,10 @@ changes.
 #### 📂 Battery Charger
 
   - [ltc4020.pdf](Integrated%20Circuit/PMIC/Battery%20Charger/ltc4020.pdf)
+
+#### 📂 Battery Monitor
+
+  - [bq76930.pdf](Integrated%20Circuit/PMIC/Battery%20Monitor/bq76930.pdf)
 
 #### 📂 Buck Step-Down
 
