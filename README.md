@@ -18,7 +18,7 @@ changes.
 
 ![GitHub repo size](https://img.shields.io/github/repo-size/BingL-Li/Altium_Suppllier-Raw_Lib?style=flat-square&logo=github) ![GitHub last commit](https://img.shields.io/github/last-commit/BingL-Li/Altium_Suppllier-Raw_Lib?style=flat-square&logo=github) ![GitHub stars](https://img.shields.io/github/stars/BingL-Li/Altium_Suppllier-Raw_Lib?style=flat-square&logo=github)
 
-![Datasheets](https://img.shields.io/badge/Datasheets-213-yellow?style=flat-square&logo=filedotio) ![Total Libraries](https://img.shields.io/badge/Libraries-92-blue?style=flat-square&logo=opensourcehardware) ![IntLib](https://img.shields.io/badge/IntLib-18-green?style=flat-square&logo=librariesdotio) ![SchLib](https://img.shields.io/badge/SchLib-37-orange?style=flat-square&logo=electron) ![PcbLib](https://img.shields.io/badge/PcbLib-37-red?style=flat-square&logo=circuitverse) ![3D Models](https://img.shields.io/badge/3D%20Models-88-purple?style=flat-square&logo=blender)
+![Datasheets](https://img.shields.io/badge/Datasheets-215-yellow?style=flat-square&logo=filedotio) ![Total Libraries](https://img.shields.io/badge/Libraries-92-blue?style=flat-square&logo=opensourcehardware) ![IntLib](https://img.shields.io/badge/IntLib-18-green?style=flat-square&logo=librariesdotio) ![SchLib](https://img.shields.io/badge/SchLib-37-orange?style=flat-square&logo=electron) ![PcbLib](https://img.shields.io/badge/PcbLib-37-red?style=flat-square&logo=circuitverse) ![3D Models](https://img.shields.io/badge/3D%20Models-89-purple?style=flat-square&logo=blender)
 
 ## Library catalog
 
@@ -29,8 +29,8 @@ changes.
 | Integrated libraries | `.IntLib` | 18 |
 | Symbol libraries | `.SchLib` | 37 |
 | Footprint libraries | `.PcbLib` | 37 |
-| 3D models | `.STP, .STEP` | 88 |
-| Datasheets | `.pdf` | 213 |
+| 3D models | `.STP, .STEP` | 89 |
+| Datasheets | `.pdf` | 215 |
 
 ### Browse by folder
 
@@ -200,7 +200,7 @@ changes.
     - [📂 **NTC**](./Discrete%20-%20Passive/Resistor/NTC/) — *📄 1 PDF*
 - [📂 Electromechanical](./Electromechanical/)
   - [📂 Actuator](./Electromechanical/Actuator/)
-  - [📂 Fan and Thermal Management](./Electromechanical/Fan%20and%20Thermal%20Management/)
+  - [📂 **Fan and Thermal Management**](./Electromechanical/Fan%20and%20Thermal%20Management/) — *📄 1 PDF*
   - [📂 Motor](./Electromechanical/Motor/)
   - [📂 **Relay**](./Electromechanical/Relay/) — *📄 1 PDF*
   - [📂 Switch](./Electromechanical/Switch/)
@@ -212,6 +212,8 @@ changes.
         - [📂 **D2F_01FL2**](./Electromechanical/Switch/Limit%20Switch/Omron%20D2F/D2F_01FL2/) — *🎯 1 3D*
         - [📂 **D2F_01FL3**](./Electromechanical/Switch/Limit%20Switch/Omron%20D2F/D2F_01FL3/) — *🎯 1 3D*
         - [📂 **D2F_01L2**](./Electromechanical/Switch/Limit%20Switch/Omron%20D2F/D2F_01L2/) — *🎯 1 3D*
+- [📂 Hardware](./Hardware/)
+  - [📂 **Standoff**](./Hardware/Standoff/) — *🎯 1 3D | 📄 1 PDF*
 - [📂 Integrated Circuit](./Integrated%20Circuit/)
   - [📂 ADC-DAC](./Integrated%20Circuit/ADC-DAC/)
     - [📂 **ADC**](./Integrated%20Circuit/ADC-DAC/ADC/) — *📄 4 PDF*
@@ -285,12 +287,14 @@ changes.
           - [📂 **AltiumDesigner**](./Integrated%20Circuit/Small%20Logic/Texas%20Instruments/74LVC/ul_SN74LVC3G34YZPR/AltiumDesigner/) — *📐 1 SchLib | 🦶 1 PcbLib | 🎯 1 3D*
             - [📂 History](./Integrated%20Circuit/Small%20Logic/Texas%20Instruments/74LVC/ul_SN74LVC3G34YZPR/AltiumDesigner/History/)
 - [📂 **Power Supply**](./Power%20Supply/) — *🎯 1 3D | 📄 2 PDF*
-- [📂 **Sensor**](./Sensor/) — *📄 1 PDF*
+- [📂 Sensor](./Sensor/)
   - [📂 Camera](./Sensor/Camera/)
     - [📂 Raspberry Pi](./Sensor/Camera/Raspberry%20Pi/)
       - [📂 **Camera Module 2**](./Sensor/Camera/Raspberry%20Pi/Camera%20Module%202/) — *📄 4 PDF*
       - [📂 **Camera Module 3**](./Sensor/Camera/Raspberry%20Pi/Camera%20Module%203/) — *📄 9 PDF*
-  - [📂 **OPB80x**](./Sensor/OPB80x/) — *🎯 1 3D | 📄 1 PDF*
+  - [📂 Optical](./Sensor/Optical/)
+    - [📂 **OPB80x**](./Sensor/Optical/OPB80x/) — *🎯 1 3D | 📄 1 PDF*
+  - [📂 **Ultrasound**](./Sensor/Ultrasound/) — *📄 1 PDF*
 
 </details>
 
@@ -523,6 +527,10 @@ changes.
 
   - [AUA0000C8.pdf](Discrete%20-%20Passive/Resistor/NTC/AUA0000C8.pdf)
 
+#### 📂 Fan and Thermal Management
+
+  - [531_6027103.pdf](Electromechanical/Fan%20and%20Thermal%20Management/531_6027103.pdf)
+
 #### 📂 Relay
 
   - [en-g6e.pdf](Electromechanical/Relay/en-g6e.pdf)
@@ -530,6 +538,10 @@ changes.
 #### 📂 Omron D2F
 
   - [D2F_0318_DS.pdf](Electromechanical/Switch/Limit%20Switch/Omron%20D2F/D2F_0318_DS.pdf)
+
+#### 📂 Standoff
+
+  - [K75p84.pdf](Hardware/Standoff/K75p84.pdf)
 
 #### 📂 ADC
 
@@ -731,10 +743,6 @@ changes.
   - [doc_rohs2_v8_2021-01-28.pdf](Power%20Supply/doc_rohs2_v8_2021-01-28.pdf)
   - [RACM550-G.pdf](Power%20Supply/RACM550-G.pdf)
 
-#### 📂 Sensor
-
-  - [td-sonocheck-abd05-us-sonotec.pdf](Sensor/td-sonocheck-abd05-us-sonotec.pdf)
-
 #### 📂 Camera Module 2
 
   - [RP-008146-DS-1-standard-camera-cable-200mm-reference-drawing.pdf](Sensor/Camera/Raspberry%20Pi/Camera%20Module%202/RP-008146-DS-1-standard-camera-cable-200mm-reference-drawing.pdf)
@@ -756,7 +764,11 @@ changes.
 
 #### 📂 OPB80x
 
-  - [OPB800.pdf](Sensor/OPB80x/OPB800.pdf)
+  - [OPB800.pdf](Sensor/Optical/OPB80x/OPB800.pdf)
+
+#### 📂 Ultrasound
+
+  - [td-sonocheck-abd05-us-sonotec.pdf](Sensor/Ultrasound/td-sonocheck-abd05-us-sonotec.pdf)
 
 </details>
 
@@ -1386,6 +1398,10 @@ changes.
 
   - [d2f-01l2.stp](Electromechanical/Switch/Limit%20Switch/Omron%20D2F/D2F_01L2/d2f-01l2.stp) *(91.0 KB)*
 
+#### 📂 Standoff
+
+  - [24939--3DModel-STEP-630548.STEP](Hardware/Standoff/24939--3DModel-STEP-630548.STEP) *(82.2 KB)*
+
 #### 📂 AltiumDesigner
 
   - [CP_20_8_ADI.step](Integrated%20Circuit/ADC-DAC/ADC/ul_AD7291BCPZ/AltiumDesigner/CP_20_8_ADI.step) *(172.9 KB)*
@@ -1404,7 +1420,7 @@ changes.
 
 #### 📂 OPB80x
 
-  - [OPB800W51Z.STEP](Sensor/OPB80x/OPB800W51Z.STEP) *(469.0 KB)*
+  - [OPB800W51Z.STEP](Sensor/Optical/OPB80x/OPB800W51Z.STEP) *(469.0 KB)*
 
 </details>
 
