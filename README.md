@@ -18,7 +18,7 @@ changes.
 
 ![GitHub repo size](https://img.shields.io/github/repo-size/BingL-Li/Altium_Suppllier-Raw_Lib?style=flat-square&logo=github) ![GitHub last commit](https://img.shields.io/github/last-commit/BingL-Li/Altium_Suppllier-Raw_Lib?style=flat-square&logo=github) ![GitHub stars](https://img.shields.io/github/stars/BingL-Li/Altium_Suppllier-Raw_Lib?style=flat-square&logo=github)
 
-![Datasheets](https://img.shields.io/badge/Datasheets-200-yellow?style=flat-square&logo=filedotio) ![Total Libraries](https://img.shields.io/badge/Libraries-92-blue?style=flat-square&logo=opensourcehardware) ![IntLib](https://img.shields.io/badge/IntLib-18-green?style=flat-square&logo=librariesdotio) ![SchLib](https://img.shields.io/badge/SchLib-37-orange?style=flat-square&logo=electron) ![PcbLib](https://img.shields.io/badge/PcbLib-37-red?style=flat-square&logo=circuitverse) ![3D Models](https://img.shields.io/badge/3D%20Models-88-purple?style=flat-square&logo=blender)
+![Datasheets](https://img.shields.io/badge/Datasheets-213-yellow?style=flat-square&logo=filedotio) ![Total Libraries](https://img.shields.io/badge/Libraries-92-blue?style=flat-square&logo=opensourcehardware) ![IntLib](https://img.shields.io/badge/IntLib-18-green?style=flat-square&logo=librariesdotio) ![SchLib](https://img.shields.io/badge/SchLib-37-orange?style=flat-square&logo=electron) ![PcbLib](https://img.shields.io/badge/PcbLib-37-red?style=flat-square&logo=circuitverse) ![3D Models](https://img.shields.io/badge/3D%20Models-88-purple?style=flat-square&logo=blender)
 
 ## Library catalog
 
@@ -30,7 +30,7 @@ changes.
 | Symbol libraries | `.SchLib` | 37 |
 | Footprint libraries | `.PcbLib` | 37 |
 | 3D models | `.STP, .STEP` | 88 |
-| Datasheets | `.pdf` | 200 |
+| Datasheets | `.pdf` | 213 |
 
 ### Browse by folder
 
@@ -286,6 +286,10 @@ changes.
             - [📂 History](./Integrated%20Circuit/Small%20Logic/Texas%20Instruments/74LVC/ul_SN74LVC3G34YZPR/AltiumDesigner/History/)
 - [📂 **Power Supply**](./Power%20Supply/) — *🎯 1 3D | 📄 2 PDF*
 - [📂 **Sensor**](./Sensor/) — *📄 1 PDF*
+  - [📂 Camera](./Sensor/Camera/)
+    - [📂 Raspberry Pi](./Sensor/Camera/Raspberry%20Pi/)
+      - [📂 **Camera Module 2**](./Sensor/Camera/Raspberry%20Pi/Camera%20Module%202/) — *📄 4 PDF*
+      - [📂 **Camera Module 3**](./Sensor/Camera/Raspberry%20Pi/Camera%20Module%203/) — *📄 9 PDF*
   - [📂 **OPB80x**](./Sensor/OPB80x/) — *🎯 1 3D | 📄 1 PDF*
 
 </details>
@@ -730,6 +734,25 @@ changes.
 #### 📂 Sensor
 
   - [td-sonocheck-abd05-us-sonotec.pdf](Sensor/td-sonocheck-abd05-us-sonotec.pdf)
+
+#### 📂 Camera Module 2
+
+  - [RP-008146-DS-1-standard-camera-cable-200mm-reference-drawing.pdf](Sensor/Camera/Raspberry%20Pi/Camera%20Module%202/RP-008146-DS-1-standard-camera-cable-200mm-reference-drawing.pdf)
+  - [RP-008149-DS-1-camera-module-2-mechanical-drawing.pdf](Sensor/Camera/Raspberry%20Pi/Camera%20Module%202/RP-008149-DS-1-camera-module-2-mechanical-drawing.pdf)
+  - [RP-008150-DS-1-camera-module-2-schematics.pdf](Sensor/Camera/Raspberry%20Pi/Camera%20Module%202/RP-008150-DS-1-camera-module-2-schematics.pdf)
+  - [RP-008156-DS-8-picamera2-manual.pdf](Sensor/Camera/Raspberry%20Pi/Camera%20Module%202/RP-008156-DS-8-picamera2-manual.pdf)
+
+#### 📂 Camera Module 3
+
+  - [RP-008151-DS-1-camera-module-3-product-brief.pdf](Sensor/Camera/Raspberry%20Pi/Camera%20Module%203/RP-008151-DS-1-camera-module-3-product-brief.pdf)
+  - [RP-008153-DS-1-camera-module-3-standard-mechanical-drawing.pdf](Sensor/Camera/Raspberry%20Pi/Camera%20Module%203/RP-008153-DS-1-camera-module-3-standard-mechanical-drawing.pdf)
+  - [RP-008155-DS-1-camera-module-3-wide-mechanical-drawing.pdf](Sensor/Camera/Raspberry%20Pi/Camera%20Module%203/RP-008155-DS-1-camera-module-3-wide-mechanical-drawing.pdf)
+  - [RP-008969-SD-3-Raspberry Pi Camera Module 3 Reference Schematic.pdf](Sensor/Camera/Raspberry%20Pi/Camera%20Module%203/RP-008969-SD-3-Raspberry%20Pi%20Camera%20Module%203%20Reference%20Schematic.pdf)
+  - [RP-009789-MM-1-Camera Module 3 Sensor Assembly Product Brief.pdf](Sensor/Camera/Raspberry%20Pi/Camera%20Module%203/RP-009789-MM-1-Camera%20Module%203%20Sensor%20Assembly%20Product%20Brief.pdf)
+  - [RP-009992-DS-1-camera-module-3-sensor-assembly-standard-normalfov-datasheet.pdf](Sensor/Camera/Raspberry%20Pi/Camera%20Module%203/RP-009992-DS-1-camera-module-3-sensor-assembly-standard-normalfov-datasheet.pdf)
+  - [RP-009993-DS-1-camera-module-3-sensor-assembly-noir-normalfov-datasheet.pdf](Sensor/Camera/Raspberry%20Pi/Camera%20Module%203/RP-009993-DS-1-camera-module-3-sensor-assembly-noir-normalfov-datasheet.pdf)
+  - [RP-009994-DS-1-camera-module-3-sensor-assembly-noir-widefov-datasheet.pdf](Sensor/Camera/Raspberry%20Pi/Camera%20Module%203/RP-009994-DS-1-camera-module-3-sensor-assembly-noir-widefov-datasheet.pdf)
+  - [RP-009995-DS-1-camera-module-3-sensor-assembly-standard-widefov-datasheet.pdf](Sensor/Camera/Raspberry%20Pi/Camera%20Module%203/RP-009995-DS-1-camera-module-3-sensor-assembly-standard-widefov-datasheet.pdf)
 
 #### 📂 OPB80x
 
