@@ -1,0 +1,4 @@
+# Keep vendor-supplied binary reference material out of textual diffs.
+*.pdf -diff
+*.zip -diff
+*.xlsx -diff

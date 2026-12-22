@@ -1,0 +1,38 @@
+# Raspberry Pi Camera Module 2 and 3
+
+Official Raspberry Pi source documents collected from the Product Information Portal. Supplier filenames are retained.
+
+## Source pages
+
+- Camera Module 2: <https://pip.raspberrypi.com/categories/652-raspberry-pi-camera-module-2>
+- Camera Module 2 design files: <https://pip.raspberrypi.com/categories/1205-design-files>
+- Camera Module 3: <https://pip.raspberrypi.com/categories/786-raspberry-pi-camera-module-3>
+- Camera Module 3 design files: <https://pip.raspberrypi.com/categories/1207-design-files>
+
+Retrieved: 2026-12-22.
+
+## Inventory
+
+| Local file | Type | SHA-256 | Official source |
+| --- | --- | --- | --- |
+| [Camera Module 2/RP-008149-DS-1-camera-module-2-mechanical-drawing.pdf](Camera%20Module%202/RP-008149-DS-1-camera-module-2-mechanical-drawing.pdf) | Design file — mechanical drawing | `3684135b13632d095ef0937b017a0145d6f145a4d2cede4affe97235c43f5103` | [download](https://pip-assets.raspberrypi.com/categories/1205-design-files/documents/RP-008149-DS-1-camera-module-2-mechanical-drawing.pdf) |
+| [Camera Module 2/RP-008150-DS-1-camera-module-2-schematics.pdf](Camera%20Module%202/RP-008150-DS-1-camera-module-2-schematics.pdf) | Design file — schematic | `f302185010468868812f8aa3b62e7a1210fb52a860386485c27baa58ef1fe7e6` | [download](https://pip-assets.raspberrypi.com/categories/1205-design-files/documents/RP-008150-DS-1-camera-module-2-schematics.pdf) |
+| [Camera Module 2/RP-008156-DS-8-picamera2-manual.pdf](Camera%20Module%202/RP-008156-DS-8-picamera2-manual.pdf) | User manual — Picamera2 | `97b43cf7cb0453eb87357e2b5f13207ef0f76d030aea041de4817b0d7d6ed2ee` | [download](https://pip-assets.raspberrypi.com/categories/652-raspberry-pi-camera-module-2/documents/RP-008156-DS-8-picamera2-manual.pdf) |
+| [Camera Module 2/RP-008146-DS-1-standard-camera-cable-200mm-reference-drawing.pdf](Camera%20Module%202/RP-008146-DS-1-standard-camera-cable-200mm-reference-drawing.pdf) | Reference drawing — standard camera cable, 200 mm | `eb57535be81b6d63e3cc5cb77ac26c84727f5b52f147819186e56bee0eab117d` | [download](https://pip-assets.raspberrypi.com/categories/652-raspberry-pi-camera-module-2/documents/RP-008146-DS-1-standard-camera-cable-200mm-reference-drawing.pdf) |
+| [Camera Module 3/RP-009993-DS-1-camera-module-3-sensor-assembly-noir-normalfov-datasheet.pdf](Camera%20Module%203/RP-009993-DS-1-camera-module-3-sensor-assembly-noir-normalfov-datasheet.pdf) | Datasheet — Noir, normal FOV sensor assembly | `e236b6b7382125226f15799bec47252f5798c7a5174717fba5ee7960f252f728` | [download](https://pip-assets.raspberrypi.com/categories/1207-design-files/documents/RP-009993-DS-1-camera-module-3-sensor-assembly-noir-normalfov-datasheet.pdf) |
+| [Camera Module 3/RP-009994-DS-1-camera-module-3-sensor-assembly-noir-widefov-datasheet.pdf](Camera%20Module%203/RP-009994-DS-1-camera-module-3-sensor-assembly-noir-widefov-datasheet.pdf) | Datasheet — Noir, wide FOV sensor assembly | `2bbbfac92e1e1e68b0e309f0aad759ee4f9902637cf1b02216665c0ad6e4d73b` | [download](https://pip-assets.raspberrypi.com/categories/1207-design-files/documents/RP-009994-DS-1-camera-module-3-sensor-assembly-noir-widefov-datasheet.pdf) |
+| [Camera Module 3/RP-009992-DS-1-camera-module-3-sensor-assembly-standard-normalfov-datasheet.pdf](Camera%20Module%203/RP-009992-DS-1-camera-module-3-sensor-assembly-standard-normalfov-datasheet.pdf) | Datasheet — standard, normal FOV sensor assembly | `92cb659c2f825326ad7de5f962aadc8342b82da92624c3a11ad18e623e50ac9c` | [download](https://pip-assets.raspberrypi.com/categories/1207-design-files/documents/RP-009992-DS-1-camera-module-3-sensor-assembly-standard-normalfov-datasheet.pdf) |
+| [Camera Module 3/RP-009995-DS-1-camera-module-3-sensor-assembly-standard-widefov-datasheet.pdf](Camera%20Module%203/RP-009995-DS-1-camera-module-3-sensor-assembly-standard-widefov-datasheet.pdf) | Datasheet — standard, wide FOV sensor assembly | `abec0ec5202996608df9d84ff3997a5f9b4c0a883a103da797f4ddb84ddfccdb` | [download](https://pip-assets.raspberrypi.com/categories/1207-design-files/documents/RP-009995-DS-1-camera-module-3-sensor-assembly-standard-widefov-datasheet.pdf) |
+| [Camera Module 3/RP-008153-DS-1-camera-module-3-standard-mechanical-drawing.pdf](Camera%20Module%203/RP-008153-DS-1-camera-module-3-standard-mechanical-drawing.pdf) | Design file — standard module mechanical drawing | `bde27f5ab38dd46aa05713bbb17c6e8acc4cb1d48ff9109df511256f6fbc66ac` | [download](https://pip-assets.raspberrypi.com/categories/1207-design-files/documents/RP-008153-DS-1-camera-module-3-standard-mechanical-drawing.pdf) |
+| [Camera Module 3/RP-008154-DS-1-camera-module-3-step.zip](Camera%20Module%203/RP-008154-DS-1-camera-module-3-step.zip) | Design file — STEP CAD archive | `b2e2026ea5322bddf1ddcbae97c094822ee9e0ca92d7bc5c748f60a8b5ef6683` | [download](https://pip-assets.raspberrypi.com/categories/1207-design-files/documents/RP-008154-DS-1-camera-module-3-step.zip) |
+| [Camera Module 3/RP-008155-DS-1-camera-module-3-wide-mechanical-drawing.pdf](Camera%20Module%203/RP-008155-DS-1-camera-module-3-wide-mechanical-drawing.pdf) | Design file — wide module mechanical drawing | `c5f87a9b48d63857fb3d9c0a3deeec797325c56d198c80bcb77a2062e6925b92` | [download](https://pip-assets.raspberrypi.com/categories/1207-design-files/documents/RP-008155-DS-1-camera-module-3-wide-mechanical-drawing.pdf) |
+| [Camera Module 3/RP-008970-BM-2-RASPBERRY PI CAMERA MODULE 3 Reference Design BOM.xlsx](Camera%20Module%203/RP-008970-BM-2-RASPBERRY%20PI%20CAMERA%20MODULE%203%20Reference%20Design%20BOM.xlsx) | Design file — reference-design BOM | `f4a89385435f4f40d03a313b88cccb2e593c6a3122f6af558f36fd8ffb14ff05` | [download](https://pip-assets.raspberrypi.com/categories/1207-design-files/documents/RP-008970-BM-2-RASPBERRY%20PI%20CAMERA%20MODULE%203%20Reference%20Design%20BOM.xlsx) |
+| [Camera Module 3/RP-008969-SD-3-Raspberry Pi Camera Module 3 Reference Schematic.pdf](Camera%20Module%203/RP-008969-SD-3-Raspberry%20Pi%20Camera%20Module%203%20Reference%20Schematic.pdf) | Design file — reference schematic | `a527a9edc4d2b75f938f0b19d5c33ae1f482beb8e964f4f14260c786025a581b` | [download](https://pip-assets.raspberrypi.com/categories/1207-design-files/documents/RP-008969-SD-3-Raspberry%20Pi%20Camera%20Module%203%20Reference%20Schematic.pdf) |
+| [Camera Module 3/RP-008151-DS-1-camera-module-3-product-brief.pdf](Camera%20Module%203/RP-008151-DS-1-camera-module-3-product-brief.pdf) | Product brief — Camera Module 3 | `578efcad6337696a29b9c068815a01d63ddcf7beacf584051d61cf1cddeeaf0a` | [download](https://pip-assets.raspberrypi.com/categories/786-raspberry-pi-camera-module-3/documents/RP-008151-DS-1-camera-module-3-product-brief.pdf) |
+| [Camera Module 3/RP-009789-MM-1-Camera Module 3 Sensor Assembly Product Brief.pdf](Camera%20Module%203/RP-009789-MM-1-Camera%20Module%203%20Sensor%20Assembly%20Product%20Brief.pdf) | Product brief — Camera Module 3 sensor assembly | `7627926f7f5ebf6aa19b7b8fe17b8720734541a1f26e762e4b5fe9139603d45c` | [download](https://pip-assets.raspberrypi.com/categories/786-raspberry-pi-camera-module-3/documents/RP-009789-MM-1-Camera%20Module%203%20Sensor%20Assembly%20Product%20Brief.pdf) |
+
+## Notes
+
+- The Picamera2 manual and the 200 mm standard-camera-cable drawing are listed on both product pages. They are stored once under `Camera Module 2/` to avoid duplicate copies; their official source URLs above are the Camera Module 2 listing URLs.
+- `RP-008154-DS-1-camera-module-3-step.zip` is retained intact as supplied. Its archive integrity was verified after download.
+- These are supplier-provided reference files. Check the linked Product Information Portal pages for newer revisions before using them in a released design.
